@@ -60,9 +60,11 @@
 
   /* 인사말 */
   .greeting p{font-family:'Gowun Batang',serif;font-size:15px;line-height:2.2}
-  .family{margin-top:44px;font-size:15px;line-height:2.3}
+  .family{margin-top:44px;font-size:15px;line-height:2.3;display:grid;grid-template-columns:auto auto auto;justify-content:center;align-items:baseline}
+  .family p{display:contents}
+  .family span{text-align:right}
   .family b{font-weight:400;font-family:'Gowun Batang',serif;font-size:17px;margin-left:6px}
-  .family small{color:var(--soft);font-size:13px;margin:0 4px}
+  .family small{color:var(--soft);font-size:13px;margin:0 4px;text-align:left}
 
   /* 달력 */
   .when{background:var(--paper)}
@@ -176,8 +178,8 @@
       더없는 기쁨으로 간직하겠습니다.
     </p>
     <div class="family">
-      <p>이태식 · 이화숙<small>의 아들</small><b>동석</b></p>
-      <p>장희수 · 황매순<small>의 딸</small><b>유진</b></p>
+      <p><span>이태식 · 이화숙</span><small>의 아들</small><b>동석</b></p>
+      <p><span>장희수 · 황매순</span><small>의 딸</small><b>유진</b></p>
     </div>
   </section>
 
