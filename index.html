@@ -5,10 +5,10 @@
 <meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>이동석 ♥ 장유진 결혼합니다</title>
-<meta name="description" content="2027년 2월 14일 일요일 오전 10시 40분 · 더링크호텔 링크홀">
+<meta name="description" content="2027년 2월 14일 일요일 오전 10시 40분 · 더링크호텔 2F 링크홀">
 <!-- 카톡/문자 공유 시 보이는 미리보기 -->
 <meta property="og:title" content="이동석 ♥ 장유진 결혼합니다">
-<meta property="og:description" content="2027년 2월 14일 일요일 오전 10시 40분 · 더링크호텔 링크홀">
+<meta property="og:description" content="2027년 2월 14일 일요일 오전 10시 40분 · 더링크호텔 2F 링크홀">
 <meta property="og:image" content="https://jangjean.github.io/wedding/images/og.jpg">
 <meta property="og:url" content="https://jangjean.github.io/wedding/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -60,9 +60,11 @@
 
   /* 인사말 */
   .greeting p{font-family:'Gowun Batang',serif;font-size:15px;line-height:2.2}
-  .family{margin-top:44px;font-size:15px;line-height:2.3}
+  .family{margin-top:44px;font-size:15px;line-height:2.3;display:grid;grid-template-columns:auto auto auto;justify-content:center;align-items:baseline}
+  .family p{display:contents}
+  .family span{text-align:right}
   .family b{font-weight:400;font-family:'Gowun Batang',serif;font-size:17px;margin-left:6px}
-  .family small{color:var(--soft);font-size:13px;margin:0 4px}
+  .family small{color:var(--soft);font-size:13px;margin:0 4px;text-align:left}
 
   /* 달력 */
   .when{background:var(--paper)}
@@ -157,7 +159,7 @@
     <div class="hero-text">
       <p class="hero-date">2027. 02. 14 SUN</p>
       <p class="hero-names">이동석<span>&amp;</span>장유진</p>
-      <p class="hero-place">오전 10시 40분 · 더링크호텔 링크홀</p>
+      <p class="hero-place">오전 10시 40분 · 더링크호텔 2F 링크홀</p>
     </div>
   </section>
 
@@ -176,8 +178,8 @@
       더없는 기쁨으로 간직하겠습니다.
     </p>
     <div class="family">
-      <p>이태식 · 이화숙<small>의 아들</small><b>동석</b></p>
-      <p>장희수 · 황매순<small>의 딸</small><b>유진</b></p>
+      <p><span>이태식 · 이화숙</span><small>의 아들</small><b>동석</b></p>
+      <p><span>장희수 · 황매순</span><small>의 딸</small><b>유진</b></p>
     </div>
   </section>
 
@@ -202,13 +204,13 @@
   <section class="where fade">
     <p class="eyebrow">Location</p>
     <h2>오시는 길</h2>
-    <p class="venue">더링크호텔 링크홀</p>
+    <p class="venue">더링크호텔 2F 링크홀</p>
     <p class="addr">서울 구로구 경인로 610</p>
     <button class="copy-addr" data-copy="서울 구로구 경인로 610">주소 복사</button>
 
     <div class="map-btns">
-      <a href="https://map.naver.com/p/search/%EB%8D%94%EB%A7%81%ED%81%AC%EC%84%9C%EC%9A%B8%20%ED%8A%B8%EB%A6%AC%EB%B7%B0%ED%8A%B8%20%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4" target="_blank" rel="noopener">네이버 지도</a>
-      <a href="https://map.kakao.com/link/search/%EB%8D%94%EB%A7%81%ED%81%AC%EC%84%9C%EC%9A%B8%ED%98%B8%ED%85%94" target="_blank" rel="noopener">카카오맵</a>
+      <a href="https://map.naver.com/p/search/%EB%8D%94%EB%A7%81%ED%81%AC%EC%84%9C%EC%9A%B8%20%ED%8A%B8%EB%A6%AC%EB%B7%B0%ED%8A%B8%20%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%20%ED%98%B8%ED%85%94%20%EC%9B%A8%EB%94%A9" target="_blank" rel="noopener">네이버 지도</a>
+      <a href="https://map.kakao.com/link/search/%EB%8D%94%EB%A7%81%ED%81%AC%EC%84%9C%EC%9A%B8%20%ED%8A%B8%EB%A6%AC%EB%B7%B0%ED%8A%B8%20%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%20%ED%98%B8%ED%85%94" target="_blank" rel="noopener">카카오맵</a>
     </div>
 
     <div class="info">
@@ -375,7 +377,7 @@ async function copy(text) {
 }
 document.querySelectorAll('[data-copy]').forEach(b => b.onclick = () => copy(b.dataset.copy));
 document.getElementById('shareBtn').onclick = async () => {
-  const data = { title: '이동석 ♥ 장유진 결혼합니다', text: '2027년 2월 14일 오전 10시 40분, 더링크호텔 링크홀', url: location.href };
+  const data = { title: '이동석 ♥ 장유진 결혼합니다', text: '2027년 2월 14일 오전 10시 40분, 더링크호텔 2F 링크홀', url: location.href };
   if (navigator.share) { try { await navigator.share(data); } catch (e) {} }
   else copy(location.href);
 };
